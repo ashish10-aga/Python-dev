@@ -22,7 +22,7 @@ class GeminiAssistant:
     def __init__(self, api_key: Optional[str] = None):
         """Initialize Gemini Assistant"""
         # Get API key from environment or parameter
-        self.api_key = api_key or os.getenv('AIzaSyCFjLmt7fD2P1H1UKpa6ZeX0WOAk1qjxNI')
+        self.api_key = api_key or os.getenv
         
         if not self.api_key:
             print("⚠ ERROR: Google API key not found!")
